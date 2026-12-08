@@ -26,6 +26,8 @@ on:
 jobs:
   tag_image:
     name: Tag Image
+    permissions:
+      contents: write
     # ubuntu-latest can also be used.
     runs-on: ubuntu-22.04
     environment: dev
