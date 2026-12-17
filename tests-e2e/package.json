@@ -11,7 +11,7 @@
     "@typescript-eslint/parser": "^8.26.1",
     "adm-zip": "^0.6.0",
     "axios": "^1.7.9",
-    "cypress": "^14.1.0",
+    "cypress": "^16.6.0",
     "cypress-delete-downloads-folder": "^0.0.6",
     "eslint": "^9.22.0",
     "jsdoc": "^4.0.4",
